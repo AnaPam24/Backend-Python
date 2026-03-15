@@ -1,0 +1,50 @@
+[
+  {
+    "model": "user_api.UserProfile",
+    "pk": 1,
+    "fields": {
+      "mongo_id": "5f9303f40e730000c20060ac",
+      "user_id": 1,
+      "sae_client": 111,
+      "type_id": 1,
+      "alias": "user_1_alias XXX",
+      "is_active": 1
+    }
+  },
+  {
+    "model": "user_api.UserProfile",
+    "pk": 2,
+    "fields": {
+      "mongo_id": "5f9303f40e730000c20060ac",
+      "user_id": 1,
+      "sae_client": 111,
+      "type_id": 2,
+      "alias": "user_1_alias XXX",
+      "is_active": 1
+    }
+  },
+  {
+    "model": "user_api.UserProfile",
+    "pk": 3,
+    "fields": {
+      "mongo_id": "5f9303f40e730000c20060ac",
+      "user_id": 1,
+      "sae_client": 111,
+      "type_id": 3,
+      "alias": "user_1_alias XXX",
+      "is_active": 1
+    }
+  },
+  {
+    "model": "user_api.UserProfile",
+    "pk": 4,
+    "fields": {
+      "mongo_id": "5f9303f40e730000c20060ac",
+      "user_id": 1,
+      "sae_client": 111,
+      "type_id": 4,
+      "alias": "user_1_alias XXX",
+      "is_active": 1
+    }
+  }
+]

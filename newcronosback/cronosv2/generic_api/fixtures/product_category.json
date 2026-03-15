@@ -1,0 +1,123 @@
+[
+  {
+    "model": "generic_api.ProductCategory",
+    "pk": 1,
+    "fields": {
+      "line_id": 4,
+      "name": "Root WOLKEN",
+      "description": "Tree root of product categories",
+      "lft": 1,
+      "rgt": 14
+    }
+  },
+  {
+    "model": "generic_api.ProductCategory",
+    "pk": 2,
+    "fields": {
+      "line_id": 4,
+      "name": "Curtains",
+      "description": "Curtains description",
+      "lft": 12,
+      "rgt": 13
+    }
+  },
+  {
+    "model": "generic_api.ProductCategory",
+    "pk": 3,
+    "fields": {
+      "line_id": 4,
+      "name": "Awnings",
+      "description": "Awnings description",
+      "lft": 10,
+      "rgt": 11
+    }
+  },
+  {
+    "model": "generic_api.ProductCategory",
+    "pk": 4,
+    "fields": {
+      "line_id": 4,
+      "name": "Blinds",
+      "description": "Blinds description",
+      "lft": 2,
+      "rgt": 9
+    }
+  },
+  {
+    "model": "generic_api.ProductCategory",
+    "pk": 5,
+    "fields": {
+      "line_id": 4,
+      "name": "Vertical",
+      "description": "Vertical Blinds description",
+      "lft": 7,
+      "rgt": 8
+    }
+  },
+  {
+    "model": "generic_api.ProductCategory",
+    "pk": 6,
+    "fields": {
+      "line_id": 4,
+      "name": "Horizontal",
+      "description": "Horizontal Blinds description",
+      "lft": 5,
+      "rgt": 6
+    }
+  },
+  {
+    "model": "generic_api.ProductCategory",
+    "pk": 7,
+    "fields": {
+      "line_id": 4,
+      "name": "Rollable",
+      "description": "Rollable Blinds description",
+      "lft": 3,
+      "rgt": 4
+    }
+  },
+  {
+    "model": "generic_api.ProductCategory",
+    "pk": 8,
+    "fields": {
+      "line_id": 5,
+      "name": "Root WOLKEN-HD",
+      "description": "Tree root of product categories",
+      "lft": 1,
+      "rgt": 8
+    }
+  },
+  {
+    "model": "generic_api.ProductCategory",
+    "pk": 9,
+    "fields": {
+      "line_id": 5,
+      "name": "Blinds",
+      "description": "Blinds description",
+      "lft": 2,
+      "rgt": 7
+    }
+  },
+  {
+    "model": "generic_api.ProductCategory",
+    "pk": 10,
+    "fields": {
+      "line_id": 5,
+      "name": "Vertical",
+      "description": "Vertical Blinds description",
+      "lft": 3,
+      "rgt": 4
+    }
+  },
+  {
+    "model": "generic_api.ProductCategory",
+    "pk": 11,
+    "fields": {
+      "line_id": 5,
+      "name": "Horizontal",
+      "description": "Horizontal Blinds description",
+      "lft": 5,
+      "rgt": 6
+    }
+  }
+]

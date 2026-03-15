@@ -1,0 +1,18 @@
+[
+  {
+    "model": "generic_api.Language",
+    "pk": 1,
+    "fields": {
+      "name": "Spanish",
+      "code": "Es"
+    }
+  },
+  {
+    "model": "generic_api.Language",
+    "pk": 2,
+    "fields": {
+      "name": "English",
+      "code": "En"
+    }
+  }
+]

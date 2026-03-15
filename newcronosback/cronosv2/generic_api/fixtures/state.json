@@ -1,0 +1,322 @@
+[
+  {
+    "model": "generic_api.State",
+    "pk": 1,
+    "fields": {
+      "name": "Aguascalientes",
+      "description": "",
+      "country_id": 1,
+      "code": "AGU"
+    }
+  },
+  {
+    "model": "generic_api.State",
+    "pk": 2,
+    "fields": {
+      "name": "Baja California",
+      "description": "",
+      "country_id": 1,
+      "code": "BCN"
+    }
+  },
+  {
+    "model": "generic_api.State",
+    "pk": 3,
+    "fields": {
+      "name": "Baja California Sur",
+      "description": "",
+      "country_id": 1,
+      "code": "BCS"
+    }
+  },
+  {
+    "model": "generic_api.State",
+    "pk": 4,
+    "fields": {
+      "name": "Campeche",
+      "description": "",
+      "country_id": 1,
+      "code": "CAM"
+    }
+  },
+  {
+    "model": "generic_api.State",
+    "pk": 5,
+    "fields": {
+      "name": "Chiapas",
+      "description": "",
+      "country_id": 1,
+      "code": "CHP"
+    }
+  },
+  {
+    "model": "generic_api.State",
+    "pk": 6,
+    "fields": {
+      "name": "Chihuahua",
+      "description": "",
+      "country_id": 1,
+      "code": "CHH"
+    }
+  },
+  {
+    "model": "generic_api.State",
+    "pk": 7,
+    "fields": {
+      "name": "Coahuila",
+      "description": "",
+      "country_id": 1,
+      "code": "COA"
+    }
+  },
+  {
+    "model": "generic_api.State",
+    "pk": 8,
+    "fields": {
+      "name": "Colima",
+      "description": "",
+      "country_id": 1,
+      "code": "COL"
+    }
+  },
+  {
+    "model": "generic_api.State",
+    "pk": 9,
+    "fields": {
+      "name": "Distrito Federal",
+      "description": "",
+      "country_id": 1,
+      "code": "DIF"
+    }
+  },
+  {
+    "model": "generic_api.State",
+    "pk": 10,
+    "fields": {
+      "name": "Durango",
+      "description": "",
+      "country_id": 1,
+      "code": "DUR"
+    }
+  },
+  {
+    "model": "generic_api.State",
+    "pk": 11,
+    "fields": {
+      "name": "Guanajuato",
+      "description": "",
+      "country_id": 1,
+      "code": "GUA"
+    }
+  },
+  {
+    "model": "generic_api.State",
+    "pk": 12,
+    "fields": {
+      "name": "Guerrero",
+      "description": "",
+      "country_id": 1,
+      "code": "GRO"
+    }
+  },
+  {
+    "model": "generic_api.State",
+    "pk": 13,
+    "fields": {
+      "name": "Hidalgo",
+      "description": "",
+      "country_id": 1,
+      "code": "HID"
+    }
+  },
+  {
+    "model": "generic_api.State",
+    "pk": 14,
+    "fields": {
+      "name": "Jalisco",
+      "description": "",
+      "country_id": 1,
+      "code": "JAL"
+    }
+  },
+  {
+    "model": "generic_api.State",
+    "pk": 15,
+    "fields": {
+      "name": "México",
+      "description": "",
+      "country_id": 1,
+      "code": "MEX"
+    }
+  },
+  {
+    "model": "generic_api.State",
+    "pk": 16,
+    "fields": {
+      "name": "Michoacán",
+      "description": "",
+      "country_id": 1,
+      "code": "MIC"
+    }
+  },
+  {
+    "model": "generic_api.State",
+    "pk": 17,
+    "fields": {
+      "name": "Morelos",
+      "description": "",
+      "country_id": 1,
+      "code": "MOR"
+    }
+  },
+  {
+    "model": "generic_api.State",
+    "pk": 18,
+    "fields": {
+      "name": "Nayarit",
+      "description": "",
+      "country_id": 1,
+      "code": "NAY"
+    }
+  },
+  {
+    "model": "generic_api.State",
+    "pk": 19,
+    "fields": {
+      "name": "Nuevo León",
+      "description": "",
+      "country_id": 1,
+      "code": "NLE"
+    }
+  },
+  {
+    "model": "generic_api.State",
+    "pk": 20,
+    "fields": {
+      "name": "Oaxaca",
+      "description": "",
+      "country_id": 1,
+      "code": "OAX"
+    }
+  },
+  {
+    "model": "generic_api.State",
+    "pk": 21,
+    "fields": {
+      "name": "Puebla",
+      "description": "",
+      "country_id": 1,
+      "code": "PUE"
+    }
+  },
+  {
+    "model": "generic_api.State",
+    "pk": 22,
+    "fields": {
+      "name": "Querétaro",
+      "description": "",
+      "country_id": 1,
+      "code": "QUE"
+    }
+  },
+  {
+    "model": "generic_api.State",
+    "pk": 23,
+    "fields": {
+      "name": "Quintana Roo",
+      "description": "",
+      "country_id": 1,
+      "code": "ROO"
+    }
+  },
+  {
+    "model": "generic_api.State",
+    "pk": 24,
+    "fields": {
+      "name": "San Luís Potosí",
+      "description": "",
+      "country_id": 1,
+      "code": "SLP"
+    }
+  },
+  {
+    "model": "generic_api.State",
+    "pk": 25,
+    "fields": {
+      "name": "Sinaloa",
+      "description": "",
+      "country_id": 1,
+      "code": "SIN"
+    }
+  },
+  {
+    "model": "generic_api.State",
+    "pk": 26,
+    "fields": {
+      "name": "Sonora",
+      "description": "",
+      "country_id": 1,
+      "code": "SON"
+    }
+  },
+  {
+    "model": "generic_api.State",
+    "pk": 27,
+    "fields": {
+      "name": "Tabasco",
+      "description": "",
+      "country_id": 1,
+      "code": "TAB"
+    }
+  },
+  {
+    "model": "generic_api.State",
+    "pk": 28,
+    "fields": {
+      "name": "Tamaulipas",
+      "description": "",
+      "country_id": 1,
+      "code": "TAM"
+    }
+  },
+  {
+    "model": "generic_api.State",
+    "pk": 29,
+    "fields": {
+      "name": "Tlaxcala",
+      "description": "",
+      "country_id": 1,
+      "code": "TLA"
+    }
+  },
+  {
+    "model": "generic_api.State",
+    "pk": 30,
+    "fields": {
+      "name": "Veracruz",
+      "description": "",
+      "country_id": 1,
+      "code": "VER"
+    }
+  },
+  {
+    "model": "generic_api.State",
+    "pk": 31,
+    "fields": {
+      "name": "Yucatán",
+      "description": "",
+      "country_id": 1,
+      "code": "YUC"
+    }
+  },
+  {
+    "model": "generic_api.State",
+    "pk": 32,
+    "fields": {
+      "name": "Zacatecas",
+      "description": "",
+      "country_id": 1,
+      "code": "ZAC"
+    }
+  }
+]

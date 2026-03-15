@@ -1,0 +1,32 @@
+[
+  {
+    "model": "generic_api.Currency",
+    "pk": 1,
+    "fields": {
+      "name": "Mexico Peso",
+      "code": "MXN",
+      "symbol":  "$",
+      "description": "Description of Mexico Peso currency"
+    }
+  },
+  {
+    "model": "generic_api.Currency",
+    "pk": 2,
+    "fields": {
+      "name": "United States Dollar",
+      "code": "USD",
+      "symbol":  "$",
+      "description": "Description of United States Dollar currency"
+    }
+  },
+  {
+    "model": "generic_api.Currency",
+    "pk": 3,
+    "fields": {
+      "name": "Euro Member Countries",
+      "code": "EUR",
+      "symbol":  "€",
+      "description": "Description of Euro Member Countries currency"
+    }
+  }
+]

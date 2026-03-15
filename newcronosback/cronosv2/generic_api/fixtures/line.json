@@ -1,0 +1,52 @@
+[
+  {
+    "model": "generic_api.Line",
+    "pk": 1,
+    "fields": {
+      "name": "Root-Lines",
+      "description": "Tree root of lines",
+      "lft": 1,
+      "rgt": 10
+    }
+  },
+  {
+    "model": "generic_api.Line",
+    "pk": 2,
+    "fields": {
+      "name": "Gabin",
+      "description": "Gabin line description",
+      "lft": 2,
+      "rgt": 5
+    }
+  },
+  {
+    "model": "generic_api.Line",
+    "pk": 3,
+    "fields": {
+      "name": "Solar",
+      "description": "Solar line description",
+      "lft": 3,
+      "rgt": 4
+    }
+  },
+  {
+    "model": "generic_api.Line",
+    "pk": 4,
+    "fields": {
+      "name": "Wolken",
+      "description": "Wolken line description",
+      "lft": 6,
+      "rgt": 7
+    }
+  },
+  {
+    "model": "generic_api.Line",
+    "pk": 5,
+    "fields": {
+      "name": "Homedepot",
+      "description": "Wolken-HD line description",
+      "lft": 8,
+      "rgt": 9
+    }
+  }
+]

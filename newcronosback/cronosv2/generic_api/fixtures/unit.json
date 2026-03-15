@@ -1,0 +1,20 @@
+[
+  {
+    "model": "generic_api.Unit",
+    "pk": 1,
+    "fields": {
+      "name": "Meters",
+      "symbol":  "m",
+      "description": "Description of Meter unit"
+    }
+  },
+  {
+    "model": "generic_api.Unit",
+    "pk": 2,
+    "fields": {
+      "name": "Inches",
+      "symbol":  "\"",
+      "description": "Description of Inches unit"
+    }
+  }
+]

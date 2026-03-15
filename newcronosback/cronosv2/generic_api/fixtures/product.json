@@ -1,0 +1,173 @@
+[
+  {
+    "model": "generic_api.Product",
+    "pk": 1,
+    "fields": {
+      "name": "Enrollable",
+      "description": "Rollable description HomeDepot",
+      "category_id": 9
+    }
+  },
+  {
+    "model": "generic_api.Product",
+    "pk": 2,
+    "fields": {
+      "name": "SheerElegance",
+      "description": "Sheer description HomeDepot",
+      "category_id": 9
+    }
+  },
+  {
+    "model": "generic_api.Product",
+    "pk": 3,
+    "fields": {
+      "name": "PanelDeslizante",
+      "description": "Panel Deslizante description HomeDepot",
+      "category_id": 9
+    }
+  },
+  {
+    "model": "generic_api.Product",
+    "pk": 4,
+    "fields": {
+      "name": "Romana",
+      "description": "Romana description HomeDepot",
+      "category_id": 9
+    }
+  },
+  {
+    "model": "generic_api.Product",
+    "pk": 5,
+    "fields": {
+      "name": "Horizontal Aluminio1\"",
+      "description": "Horizontal Aluminio 1\" description HomeDepot",
+      "category_id": 11
+    }
+  },
+  {
+    "model": "generic_api.Product",
+    "pk": 6,
+    "fields": {
+      "name": "Horizontal Madera",
+      "description": "Horizontal Madera description HomeDepot",
+      "category_id": 11
+    }
+  },
+  {
+    "model": "generic_api.Product",
+    "pk": 7,
+    "fields": {
+      "name": "Vertical PVC",
+      "description": "Vertical PVC description HomeDepot",
+      "category_id": 10
+    }
+  },
+  {
+    "model": "generic_api.Product",
+    "pk": 8,
+    "fields": {
+      "name": "Vertical Tela",
+      "description": "Vertical Tela description HomeDepot",
+      "category_id": 10
+    }
+  },
+  {
+    "model": "generic_api.Product",
+    "pk": 9,
+    "fields": {
+      "name": "Enrollable Cassette",
+      "description": "Rollable with cassette description Distributors",
+      "category_id": 7
+    }
+  },
+  {
+    "model": "generic_api.Product",
+    "pk": 10,
+    "fields": {
+      "name": "Enrollable SinCassette",
+      "description": "Rollable without cassette description Distributors",
+      "category_id": 7
+    }
+  },
+  {
+    "model": "generic_api.Product",
+    "pk": 11,
+    "fields": {
+      "name": "Celular",
+      "description": "Celular description Distributors",
+      "category_id": 4
+    }
+  },
+  {
+    "model": "generic_api.Product",
+    "pk": 12,
+    "fields": {
+      "name": "SheerElegance",
+      "description": "Sheer description Distributors",
+      "category_id": 4
+    }
+  },
+  {
+    "model": "generic_api.Product",
+    "pk": 13,
+    "fields": {
+      "name": "TripleShade",
+      "description": "Triple Shade description Distributors",
+      "category_id": 4
+    }
+  },
+  {
+    "model": "generic_api.Product",
+    "pk": 14,
+    "fields": {
+      "name": "PanelDeslizante",
+      "description": "Panel Deslizante description Distributors",
+      "category_id": 4
+    }
+  },
+  {
+    "model": "generic_api.Product",
+    "pk": 15,
+    "fields": {
+      "name": "Romana",
+      "description": "Romana description Distributors",
+      "category_id": 4
+    }
+  },
+  {
+    "model": "generic_api.Product",
+    "pk": 16,
+    "fields": {
+      "name": "Horizontal Aluminio1\"",
+      "description": "Horizontal Aluminio 1\" description Distributors",
+      "category_id": 6
+    }
+  },
+  {
+    "model": "generic_api.Product",
+    "pk": 17,
+    "fields": {
+      "name": "Horizontal Madera",
+      "description": "Horizontal Madera description Distributors",
+      "category_id": 6
+    }
+  },
+  {
+    "model": "generic_api.Product",
+    "pk": 18,
+    "fields": {
+      "name": "Vertical PVC",
+      "description": "Vertical PVC description Distributors",
+      "category_id": 5
+    }
+  },
+  {
+    "model": "generic_api.Product",
+    "pk": 19,
+    "fields": {
+      "name": "Vertical Tela",
+      "description": "Vertical Tela description Distributors",
+      "category_id": 5
+    }
+  }
+]

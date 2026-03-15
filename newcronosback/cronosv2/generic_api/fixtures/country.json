@@ -1,0 +1,35 @@
+[
+  {
+    "model": "generic_api.Country",
+    "pk": 1,
+    "fields": {
+      "name": "México",
+      "description": "",
+      "alpha2_code": "MX",
+      "alpha3_code": "MEX",
+      "numeric_code": "484"
+    }
+  },
+  {
+    "model": "generic_api.Country",
+    "pk": 2,
+    "fields": {
+      "name": "España",
+      "description": "",
+      "alpha2_code": "ES",
+      "alpha3_code": "ESP",
+      "numeric_code": "724"
+    }
+  },
+  {
+    "model": "generic_api.Country",
+    "pk": 3,
+    "fields": {
+      "name": "Estados Unidos de América",
+      "description": "",
+      "alpha2_code": "US",
+      "alpha3_code": "USA",
+      "numeric_code": "840"
+    }
+  }
+]

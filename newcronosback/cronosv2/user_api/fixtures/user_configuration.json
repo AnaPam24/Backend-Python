@@ -1,0 +1,12 @@
+[
+  {
+    "model": "user_api.UserConfiguration",
+    "pk": 1,
+    "fields": {
+      "user_id": 1,
+      "currency_id": 1,
+      "unit_id": 1,
+      "language_id": 1
+    }
+  }
+]

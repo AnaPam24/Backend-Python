@@ -1,0 +1,38 @@
+[
+  {
+    "model": "user_api.UserType",
+    "pk": 1,
+    "fields": {
+      "name": "distributor",
+      "mongo_collection_name": "cat_client",
+      "description": "Description of distributor user type"
+    }
+  },
+  {
+    "model": "user_api.UserType",
+    "pk": 2,
+    "fields": {
+      "name": "client",
+      "mongo_collection_name": "cat_client",
+      "description": "Description of departmental user type"
+    }
+  },
+  {
+    "model": "user_api.UserType",
+    "pk": 3,
+    "fields": {
+      "name": "app_user",
+      "mongo_collection_name": "cat_users",
+      "description": "Description of user type"
+    }
+  },
+  {
+    "model": "user_api.UserType",
+    "pk": 4,
+    "fields": {
+      "name": "employee",
+      "mongo_collection_name": "cat_employees",
+      "description": "Description of user type"
+    }
+  }
+]

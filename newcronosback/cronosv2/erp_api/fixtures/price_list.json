@@ -1,0 +1,10 @@
+[
+  {
+    "model": "erp_api.PriceList",
+    "pk": 1,
+    "fields": {
+      "name": "Base",
+      "description": "Description of basic price list"
+    }
+  }
+]
